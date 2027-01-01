@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "roland-v1200hd",
+	"name": "roland-v1200hd",
+	"shortname": "V-1200HD",
+	"description": "Controls a Roland V-1200HD video switcher",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-roland-v1200hd.git",
+	"bugs": "https://github.com/bitfocus/companion-module-roland-v1200hd/issues",
+	"maintainers": [
+		{
+			"name": "Joseph Adams",
+			"email": "josephdadams@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Roland",
+	"products": ["V-1200HD"],
+	"keywords": ["Vision mixer", "Video switcher"]
+}
